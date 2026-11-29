@@ -12,3 +12,5 @@ personal stuff:
 * trying to figure out what I wanna do in cs - open to anything not involving haskell or javafx
 ---
 ### visit https://azyn.dev/ !! (it will look better eventually I promise)
+
+### WEBSITE CURRENTLY DOWN WHILE WAITING FOR MY EDUCATION PLAN TO BE VERIFIED
