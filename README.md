@@ -13,4 +13,4 @@ personal stuff:
 ---
 ### visit https://azyn.dev/ !! (it will look better eventually I promise)
 
-### WEBSITE CURRENTLY DOWN WHILE WAITING FOR MY EDUCATION PLAN TO BE VERIFIED
+### WEBSITE CURRENTLY DOWN WHILE WAITING FOR MY EDUCATION PLAN TO BE RE-VERIFIED
